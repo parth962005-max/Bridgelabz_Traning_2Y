@@ -17,8 +17,11 @@ public class StackBascis {
 
         System.out.println(st.peek());
 
-        st.pop();
+          st.pop();
 
         System.out.println(st);
+        for(int i = st.size()-1; i >= 0; i--) {
+            System.out.println(st.get(i));
+        }
     }
 }
